@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="14dp"
+    android:background="#17243A">
+    <TextView android:id="@+id/day" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="SCHOOLTIME • ПОНЕДЕЛЬНИК" android:textColor="#AFC3E2" android:textSize="12sp"/>
+    <TextView android:id="@+id/clock" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="09:27" android:textColor="#FFFFFF" android:textSize="30sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/current" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="СЕЙЧАС: АЛГЕБРА" android:textColor="#75D6A0" android:textSize="17sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/countdown" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="До конца: 18 мин" android:textColor="#FFFFFF" android:textSize="21sp"/>
+    <TextView android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Далее: Английский • 09:55" android:textColor="#AFC3E2" android:textSize="13sp"/>
+</LinearLayout>

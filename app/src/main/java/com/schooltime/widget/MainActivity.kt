@@ -1,0 +1,17 @@
+package com.schooltime.widget
+
+import android.app.Activity
+import android.os.Bundle
+import android.widget.TextView
+
+class MainActivity : Activity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        val text = TextView(this).apply {
+            text = "SchoolTime\n\nДобавь виджет на главный экран: зажми пустое место рабочего стола → Виджеты → SchoolTime.\n\nРасписание уже внесено."
+            textSize = 20f
+            setPadding(32, 48, 32, 32)
+        }
+        setContentView(text)
+    }
+}
